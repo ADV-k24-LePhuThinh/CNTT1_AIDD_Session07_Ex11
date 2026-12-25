@@ -1,0 +1,10 @@
+{"data":{"roomId":2,"owner":"Linh","title":"Định kỳ","date":"2027-03-01","startTime":"09:00","endTime":"10:00","repeatWeeks":0},"url":"","status":400,"x":{"error":"Số tuần lặp phải từ 1 đến 12"}}
+{"data":{"roomId":2,"owner":"Linh","title":"Định kỳ","date":"2027-03-01","startTime":"09:00","endTime":"10:00","repeatWeeks":13},"url":"","status":400,"x":{"error":"Số tuần lặp phải từ 1 đến 12"}}
+{"data":{"roomId":2,"owner":"Linh","title":"Định kỳ","date":"2027-03-01","startTime":"09:00","endTime":"10:00","repeatWeeks":2.5},"url":"","status":400,"x":{"error":"Số tuần lặp phải từ 1 đến 12"}}
+{"data":{"roomId":2,"owner":"Linh","title":"Định kỳ","date":"2027-03-01","startTime":"09:00","endTime":"10:00","repeatWeeks":12},"url":"","status":201,"x":{"ok":true,"createdCount":12,"skippedDates":[]}}
+{"data":{"roomId":2,"owner":"Linh","title":"Định kỳ","date":"2020-01-01","startTime":"09:00","endTime":"10:00"},"url":"","status":400,"x":{"error":"Không thể đặt lịch trong ngày đã qua"}}
+{"data":{"roomId":2,"owner":"Linh","title":"Định kỳ","date":"2027-03-01","startTime":"09:00","endTime":"10:00"},"url":"","status":409,"x":{"error":"Phòng đã có người đặt trong giờ này (01/03/2027)","busyDates":["2027-03-01"],"canBookAvailable":false}}
+{"data":{"roomId":2,"owner":"Linh","title":"Bận","date":"2027-03-01","startTime":"10:00","endTime":"11:00"},"url":"","status":201,"x":{"ok":true,"createdCount":1,"skippedDates":[]}}
+{"data":{"startTime":"10:00","endTime":"12:00"},"url":"/10/reschedule","status":409,"x":{"error":"Phòng đã có người đặt trong giờ này"}}
+{"data":{"startTime":"11:00","endTime":"12:00"},"url":"/10/reschedule","status":200,"x":{"ok":true,"booking":{"id":23,"roomId":2,"roomName":"Phòng Trúc","owner":"Linh","title":"Định kỳ","date":"2027-03-01","startTime":"11:00","endTime":"12:00","seriesId":"229a9019-3811-4246-b770-5e3b75c8756c"}}}
+{"data":{},"url":"/11/cancel","status":200,"x":{"ok":true}}

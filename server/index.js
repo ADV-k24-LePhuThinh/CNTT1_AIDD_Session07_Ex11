@@ -49,7 +49,7 @@ createServer(async (request, response) => {
     if (!roomId || !owner || !title || !date || !startTime || !endTime || endTime <= startTime) {
       return send(response, 400, {error: 'Thông tin chưa hợp lệ'});
     }
-    const today = new Date().toISOString().slice(0, 10);
+    const today = new Date().toLocaleDateString('sv-SE');
     if (date < today) {
       return send(response, 400, {error: 'Không thể đặt lịch trong ngày đã qua'});
     }
@@ -62,7 +62,7 @@ createServer(async (request, response) => {
     const busy = dates.filter((day) => findClash.get(roomId, day, endTime, startTime));
     if (busy.length > 0 && clashAction !== 'available') {
       const list = busy.map((day) => day.split('-').reverse().join('/')).join(', ');
-      return send(response, 409, {error: `Phòng đã có người đặt trong giờ này (${list})`, busyDates: busy, canBookAvailable: true});
+      return send(response, 409, {error: `Phòng đã có người đặt trong giờ này (${list})`, busyDates: busy, canBookAvailable: busy.length < dates.length});
     }
     const datesToBook = clashAction === 'available' ? dates.filter((day) => !busy.includes(day)) : dates;
     if (datesToBook.length === 0) return send(response, 409, {error: 'Tất cả các tuần đều bị trùng'});

@@ -22,3 +22,5 @@ Họp giao ban tuần nào cũng có mà phải đặt từng tuần.
 - Không được đặt lịch có ngày bắt đầu trước ngày hiện tại.
 - Khi hủy các buổi còn lại trên giao diện, các buổi trước buổi đang chọn vẫn được giữ lại.
 - Đổi giờ một buổi kiểm tra xung đột và giữ series_id của chuỗi.
+- Chọn Thôi không ghi dữ liệu. Sửa thông tin sau cảnh báo phải kiểm tra trùng lại. Nếu trùng toàn bộ thì không cho đặt tuần trống.
+- Khi đổi giờ bị trùng, giữ nguyên dòng cũ. Khi thành công, ghi cancelled_at và thêm dòng mới cùng chuỗi.
